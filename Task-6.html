@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        // 1. Student Attendance System
+        // Create two arrays:
+        // presentStudents
+        // absentStudents
+        // Merge both arrays using spread operator
+        // Add one new student at last
+        // Print final array
+
+            // ANS:-
+                let presentstudents = ["Revanth","Mukesh","Sai Teja"];
+                let absentstudents = ["Akhliesh","sai Eshwar"];
+                let finalstudents = [...presentstudents,...absentstudents,"new student"];
+                console.log(finalstudents);
+                
+
+        // 2. E-Commerce Cart
+        // Create object for mobile details
+        // Create another object for charger details
+        // Merge both objects using spread operator
+        // Add deliveryDate property
+        // Print final object
+
+            // ANS:-
+                let mobiledetails = {
+                    Brand:"Apple",
+                    price:"135000"
+                };
+                let chargingdetails = {
+                    type:"Lighling cable",
+                    time:"35 mints"
+                };
+                let cart = {
+                    ...mobiledetails,...chargingdetails,deliverydate:"19-may-2026"
+                };
+                console.log(cart);
+                
+
+        // 3. Food Delivery App
+        // Create function named orderFood()
+        // Accept multiple food items using rest operator
+        // Print:
+        // Total items ordered
+        // First item
+        // Last item
+
+            // ANS:-
+                function orderfood(...foods) {
+                    let total = foods.length;
+                    let first = foods.shift();
+                    let last = foods.pop();
+
+                    console.log("Total items orderd: ",total);
+                    console.log("First item: ",first);
+                    console.log("Last item: ",last);
+                }
+                orderfood("Biryani","friedRice","panner","Tandoori chicken")
+
+        // 4. Employee Salary Filter
+        // Create array of employee objects
+        // Filter employees whose salary is above 50000
+        // Print filtered employees
+
+            // ANS:-
+                let employee = [
+                    {name: "sai",salary:40000},
+                    {name: "mukesh",salary:60000},
+                    {name: "Revanth",salary:75000},
+                    {name: "Akhilesh",salary:45000},
+                ]
+                let filteredemployees = employee.filter(employee => employee.salary > 50000);
+                console.log(filteredemployees);
+                
+
+        // 5. Online Game Score Board
+        // Create array of scores
+        // Use reduce()
+        // Find total score of all players
+        // Print final total
+
+        // ANS:-
+            let scoreBoard = [150,350,50,65,200,110];
+            let totalscore = scoreBoard.reduce((total,score)=>{
+                return total + score;
+            }, 0);
+            console.log("Total Score: ",totalscore);
+            
+    </script>
+</body>
+</html>
